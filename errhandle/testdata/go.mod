@@ -1,10 +1,10 @@
 module testdata
 
-go 1.25.8
+go 1.26.3
 
 require (
 	github.com/pkg/errors v0.9.1
-	github.com/qor5/go-que v1.1.0
+	github.com/qor5/go-que v1.1.1
 )
 
-require golang.org/x/time v0.0.0-20200416051211-89c76fbcd5d1 // indirect
+require golang.org/x/time v0.15.0 // indirect
